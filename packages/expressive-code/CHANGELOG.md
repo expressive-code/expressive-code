@@ -1,5 +1,45 @@
 # expressive-code
 
+## 0.44.4
+
+### Patch Changes
+
+- @expressive-code/core@0.44.4
+- @expressive-code/plugin-frames@0.44.4
+- @expressive-code/plugin-shiki@0.44.4
+- @expressive-code/plugin-text-markers@0.44.4
+
+## 0.44.3
+
+### Patch Changes
+
+- Updated dependencies [4612143]
+  - @expressive-code/core@0.44.3
+  - @expressive-code/plugin-frames@0.44.3
+  - @expressive-code/plugin-shiki@0.44.3
+  - @expressive-code/plugin-text-markers@0.44.3
+
+## 0.44.2
+
+### Patch Changes
+
+- Updated dependencies [9212ad7]
+  - @expressive-code/plugin-frames@0.44.2
+  - @expressive-code/core@0.44.2
+  - @expressive-code/plugin-shiki@0.44.2
+  - @expressive-code/plugin-text-markers@0.44.2
+
+## 0.44.1
+
+### Patch Changes
+
+- ef538d8: Prevent a white corner from appearing when themed horizontal and vertical scrollbars are both visible.
+- Updated dependencies [ef538d8]
+  - @expressive-code/core@0.44.1
+  - @expressive-code/plugin-frames@0.44.1
+  - @expressive-code/plugin-shiki@0.44.1
+  - @expressive-code/plugin-text-markers@0.44.1
+
 ## 0.44.0
 
 ### Patch Changes

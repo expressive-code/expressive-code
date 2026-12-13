@@ -1,5 +1,30 @@
 # remark-expressive-code
 
+## 0.44.4
+
+### Patch Changes
+
+- expressive-code@0.44.4
+
+## 0.44.3
+
+### Patch Changes
+
+- expressive-code@0.44.3
+
+## 0.44.2
+
+### Patch Changes
+
+- expressive-code@0.44.2
+
+## 0.44.1
+
+### Patch Changes
+
+- Updated dependencies [ef538d8]
+  - expressive-code@0.44.1
+
 ## 0.44.0
 
 ### Patch Changes

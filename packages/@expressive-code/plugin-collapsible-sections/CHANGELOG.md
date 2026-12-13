@@ -1,5 +1,32 @@
 # @expressive-code/plugin-collapsible-sections
 
+## 0.44.4
+
+### Patch Changes
+
+- f2a4e5c: Fixes styling to hide the default `<details>` marker in newer WebKit browsers
+  - @expressive-code/core@0.44.4
+
+## 0.44.3
+
+### Patch Changes
+
+- Updated dependencies [4612143]
+  - @expressive-code/core@0.44.3
+
+## 0.44.2
+
+### Patch Changes
+
+- @expressive-code/core@0.44.2
+
+## 0.44.1
+
+### Patch Changes
+
+- Updated dependencies [ef538d8]
+  - @expressive-code/core@0.44.1
+
 ## 0.44.0
 
 ### Patch Changes

@@ -1,5 +1,21 @@
 # @expressive-code/core
 
+## 0.44.4
+
+## 0.44.3
+
+### Patch Changes
+
+- 4612143: Updates `postcss-nested` dependency
+
+## 0.44.2
+
+## 0.44.1
+
+### Patch Changes
+
+- ef538d8: Prevent a white corner from appearing when themed horizontal and vertical scrollbars are both visible.
+
 ## 0.44.0
 
 ## 0.43.1

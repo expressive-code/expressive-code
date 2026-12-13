@@ -1,5 +1,32 @@
 # @expressive-code/plugin-frames
 
+## 0.44.4
+
+### Patch Changes
+
+- @expressive-code/core@0.44.4
+
+## 0.44.3
+
+### Patch Changes
+
+- Updated dependencies [4612143]
+  - @expressive-code/core@0.44.3
+
+## 0.44.2
+
+### Patch Changes
+
+- 9212ad7: Improve German localisation
+  - @expressive-code/core@0.44.2
+
+## 0.44.1
+
+### Patch Changes
+
+- Updated dependencies [ef538d8]
+  - @expressive-code/core@0.44.1
+
 ## 0.44.0
 
 ### Patch Changes
