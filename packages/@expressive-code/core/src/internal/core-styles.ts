@@ -284,6 +284,9 @@ export function getCoreBaseStyles({
 			/* Show horizontal scrollbar if required */
 			overflow-x: auto;
 
+			/* RTL support: Start scrolling at the beginning of the lines */
+			direction: ltr;
+
 			/* Enable word wrapping on demand */
 			&.wrap .${codeLineClass} .code {
 				white-space: pre-wrap;
