@@ -119,6 +119,24 @@ describe('Renders text markers', async () => {
 			})
 		})
 
+		test(`Ignores empty plaintext markers`, async ({ task: { name: testName } }) => {
+			await renderAndOutputHtmlSnapshot({
+				testName,
+				testBaseDir: __dirname,
+				fixtures: buildThemeFixtures(themes, {
+					code: inlineMarkerTestCode,
+					language: 'astro',
+					meta: `"" mark="" ins='' del="" ins="mighty"`,
+					plugins: [pluginTextMarkers()],
+					engineOptions: { defaultProps: { mark: ['', 'puny'] } },
+					blockValidationFn: buildMarkerValidationFn([
+						{ markerType: 'mark', text: 'puny' },
+						{ markerType: 'ins', text: 'mighty' },
+					]),
+				}),
+			})
+		})
+
 		test(`Inline RegExp markers`, async ({ task: { name: testName } }) => {
 			await renderAndOutputHtmlSnapshot({
 				testName,

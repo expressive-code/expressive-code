@@ -13,8 +13,8 @@ export function getInlineSearchTermMatches(lineText: string, codeBlock: Expressi
 
 	MarkerTypeOrder.forEach((markerType) => {
 		toDefinitionsArray(codeBlock.props[markerType]).forEach((definition) => {
-			// Handle plaintext string definitions
-			if (typeof definition === 'string') {
+			// Handle plaintext string definitions (empty strings are ignored: the search below would never advance)
+			if (typeof definition === 'string' && definition) {
 				let idx = lineText.indexOf(definition, 0)
 				while (idx > -1) {
 					markerMatches.push({
