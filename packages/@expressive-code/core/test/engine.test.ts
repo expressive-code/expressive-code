@@ -156,6 +156,10 @@ describe('ExpressiveCodeEngine', () => {
 			const engine = new ExpressiveCodeEngine({ useThemedScrollbars: false })
 			expect(await engine.getBaseStyles()).not.toMatch(/::-webkit-scrollbar/)
 		})
+		test('Code blocks start scrolling at the beginning of the lines on RTL pages', async () => {
+			const engine = new ExpressiveCodeEngine({})
+			expect(await engine.getBaseStyles()).toMatch(/ pre\{[^{}]*direction:ltr/)
+		})
 		test('Base styles do not contain unexpected newlines', async () => {
 			const engine = new ExpressiveCodeEngine({})
 			const styles = await engine.getBaseStyles()
